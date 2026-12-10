@@ -6,7 +6,7 @@
 
 make.fun entry for **Funniest Error Message for Real Life Wins**
 (`u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b`).
-Bounty page: https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b
+Bounty page: [Funniest Error Message for Real Life Wins](https://make.fun/bounty/u-hamsyh-funniest-error-message-for-real-life-wins-2930ba2b)
 
 One single-sentence error message for an everyday human problem, with a
 realistic error code: the dryer reports the wash complete, then files the
